@@ -70,7 +70,7 @@ section {
     background-image: url("https://www.transparenttextures.com/patterns/dark-wood.png");
     border: 7px solid #362307;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
-    border-radius: 25%;
+    border-radius: 15%;
 }
 
 .notebook {
@@ -146,3 +146,37 @@ figcaption {
     font-size: 0.8rem;
 }
 
+.drawer {
+    position: absolute;
+    z-index: 1;
+    background-color: #4a2e16;
+    border: 4px solid #362307;
+    padding: 12px;
+    box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.6);
+    transition: transform 0.4s ease;
+}
+
+#top-drawer {
+    width: 300px;
+    height: 220px;
+    left: 80px;
+    top: -24px;
+    padding-top: 30px;
+}
+
+#top-drawer:hover {
+    transform: translateY(-180px);
+}
+
+#left-drawer {
+    width: 220px;
+    height: 210px;
+    left: -24px;
+    top: 45px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+#left-drawer:hover {
+    transform: translateX(-170px);
+}
