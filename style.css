@@ -1,5 +1,7 @@
 body {
     background-color: #1b4179;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.1) 2px, transparent 2px);
+    background-size: 24px 24px;
     color: #9ab2d6;
     font-family: 'Rubic Scribble', cursive;
     text-align: center;
@@ -78,6 +80,20 @@ section {
     height: 205px;
     margin: 0 auto;
     background-color: #1671ae;
+    background-image: repeating-linear-gradient(
+        45deg,
+        rgba(255, 255, 255, 0.05) 0px,
+        rgba(255, 255, 255, 0.05) 2px,
+        transparent 2px,
+        transparent 6px
+    ),
+    repeating-linear-gradient(
+        -45deg,
+        rgba(255, 255, 255, 0.05) 0px,
+        rgba(255, 255, 255, 0.05) 2px,
+        transparent 2px,
+        transparent 6px
+    );
     border-left: 6px solid #976123;
     padding: 34px 16px 20px 22px;
     transform: rotate(-3deg);
